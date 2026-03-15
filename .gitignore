@@ -1,0 +1,22 @@
+# Python
+venv/
+Backend/venv/
+Backend/__pycache__/
+*.pyc
+
+# Database
+Backend/*.db
+
+# Upload images
+Backend/uploads/
+
+# Node
+Frontend/node_modules/
+Frontend/dist/
+
+# Env files
+.env
+Frontend/.env
+
+# OS files
+.DS_Store
